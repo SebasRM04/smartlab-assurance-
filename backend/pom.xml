@@ -71,6 +71,12 @@
             <scope>runtime</scope>
         </dependency>
 
+        <dependency>
+            <groupId>org.postgresql</groupId>
+            <artifactId>postgresql</artifactId>
+            <scope>runtime</scope>
+        </dependency>
+
         <!-- H2 solo para mvn test (application.properties de src/test) -->
         <dependency>
             <groupId>com.h2database</groupId>
