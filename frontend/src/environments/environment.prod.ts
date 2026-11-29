@@ -1,3 +1,3 @@
 export const environment = {
-  apiUrl: 'https://REEMPLAZAR.onrender.com/api',
+  apiUrl: 'https://smartlab-assurance.onrender.com/api',
 };
