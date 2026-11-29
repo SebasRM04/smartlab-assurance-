@@ -25,3 +25,6 @@ Thumbs.db
 # Variables de entorno / configuración local (si se agrega en APF2)
 .env
 application-local.properties
+
+
+app.yaml

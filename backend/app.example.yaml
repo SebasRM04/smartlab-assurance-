@@ -1,0 +1,12 @@
+runtime: java21
+instance_class: F2
+
+env_variables:
+  SPRING_PROFILES_ACTIVE: "gcp"
+  SPRING_DATASOURCE_URL: "jdbc:mysql://IP_PUBLICA_CLOUD_SQL:3306/smartlab?sslMode=REQUIRED&allowPublicKeyRetrieval=true&serverTimezone=America/Lima"
+  SPRING_DATASOURCE_USERNAME: "root"
+  SPRING_DATASOURCE_PASSWORD: "TU_PASSWORD_DE_CLOUD_SQL"
+  APP_JWT_SECRET: "UNA_CADENA_LARGA_DE_64_CARACTERES_O_MAS"
+  APP_CORS_ALLOWED_ORIGINS: "http://localhost:4200"
+  # Los datos se importan desde tu MySQL local, no se generan en el arranque
+  APP_SEED_DATOS_MASIVOS: "false"
