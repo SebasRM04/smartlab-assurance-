@@ -1,3 +1,4 @@
+// URL base del backend Spring Boot. Cámbiala si el API corre en otro host o puerto.
 export const environment = {
-  apiUrl: 'https://REEMPLAZAR.onrender.com/api',
+  apiUrl: 'http://localhost:8080/api',
 };
